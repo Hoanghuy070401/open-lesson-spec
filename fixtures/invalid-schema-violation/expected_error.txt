@@ -1,0 +1,3 @@
+check_id=schema.invalid_project_yaml
+validator=open-lesson-spec
+note=project.yaml có status='published', ngoài enum draft|in_review|locked|exported

@@ -1,0 +1,9 @@
+{
+  "schema_version": "0.1.0",
+  "artifact_id": "student-handout",
+  "title": "Phiếu học tập — Cơ năng",
+  "claim_ids": [
+    "C1"
+  ],
+  "approved": false
+}

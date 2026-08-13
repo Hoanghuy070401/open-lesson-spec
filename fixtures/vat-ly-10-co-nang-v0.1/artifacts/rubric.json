@@ -1,0 +1,187 @@
+{
+  "schema_version": "0.1.0",
+  "rubrics": [
+    {
+      "rubric_id": "student-activity",
+      "title": "Rubric hoạt động học sinh (mỗi tiêu chí 0–2 điểm, tổng 8 điểm)",
+      "criteria": [
+        {
+          "criterion_id": "bieu-dien-chuyen-hoa",
+          "description": "Biểu diễn chuyển hóa",
+          "levels": [
+            {
+              "label": "2 điểm",
+              "descriptor": "Đúng xu hướng động năng, thế năng và tổng ở cả ba vị trí"
+            },
+            {
+              "label": "1 điểm",
+              "descriptor": "Đúng phần lớn nhưng sai/thiếu một vị trí"
+            },
+            {
+              "label": "0 điểm",
+              "descriptor": "Không thể hiện được quan hệ"
+            }
+          ]
+        },
+        {
+          "criterion_id": "dieu-kien-ap-dung",
+          "description": "Điều kiện áp dụng",
+          "levels": [
+            {
+              "label": "2 điểm",
+              "descriptor": "Nêu rõ bỏ qua ma sát/lực cản hoặc lực không bảo toàn không sinh công"
+            },
+            {
+              "label": "1 điểm",
+              "descriptor": "Nhắc “không ma sát” nhưng không gắn với kết luận"
+            },
+            {
+              "label": "0 điểm",
+              "descriptor": "Khẳng định cơ năng luôn bảo toàn"
+            }
+          ]
+        },
+        {
+          "criterion_id": "phan-biet-nang-luong",
+          "description": "Phân biệt năng lượng",
+          "levels": [
+            {
+              "label": "2 điểm",
+              "descriptor": "Giải thích cơ năng giảm và nhiệt năng tăng; không nói năng lượng biến mất"
+            },
+            {
+              "label": "1 điểm",
+              "descriptor": "Nhận ra nhiệt năng nhưng giải thích chưa đủ"
+            },
+            {
+              "label": "0 điểm",
+              "descriptor": "Nói năng lượng mất đi"
+            }
+          ]
+        },
+        {
+          "criterion_id": "van-dung",
+          "description": "Vận dụng",
+          "levels": [
+            {
+              "label": "2 điểm",
+              "descriptor": "Chọn đúng trạng thái đầu–cuối, công thức, đơn vị và giải thích"
+            },
+            {
+              "label": "1 điểm",
+              "descriptor": "Có hướng đúng nhưng sai một bước tính"
+            },
+            {
+              "label": "0 điểm",
+              "descriptor": "Không thiết lập được bài toán"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rubric_id": "teacher-review",
+      "title": "Rubric thẩm định bài dành cho hai giáo viên (chấm từng tiêu chí: Đạt / Cần sửa / Không đủ bằng chứng)",
+      "criteria": [
+        {
+          "criterion_id": "muc-tieu-quan-sat-duoc",
+          "description": "Mục tiêu quan sát được",
+          "levels": [
+            {
+              "label": "Đạt khi",
+              "descriptor": "Mỗi mục tiêu dùng hành vi có thể xem/chấm"
+            },
+            {
+              "label": "Bằng chứng cần ghi",
+              "descriptor": "Trích mục tiêu và hoạt động đánh giá tương ứng"
+            }
+          ]
+        },
+        {
+          "criterion_id": "lien-ket-su-pham",
+          "description": "Liên kết sư phạm",
+          "levels": [
+            {
+              "label": "Đạt khi",
+              "descriptor": "Mỗi mục tiêu có phần dạy, luyện và đánh giá"
+            },
+            {
+              "label": "Bằng chứng cần ghi",
+              "descriptor": "Dòng trong ma trận mục tiêu"
+            }
+          ]
+        },
+        {
+          "criterion_id": "do-chinh-xac",
+          "description": "Độ chính xác",
+          "levels": [
+            {
+              "label": "Đạt khi",
+              "descriptor": "Không còn claim cốt lõi sai hoặc thiếu điều kiện"
+            },
+            {
+              "label": "Bằng chứng cần ghi",
+              "descriptor": "Claim và nguồn/vị trí hỗ trợ"
+            }
+          ]
+        },
+        {
+          "criterion_id": "tai-nhan-thuc",
+          "description": "Tải nhận thức",
+          "levels": [
+            {
+              "label": "Đạt khi",
+              "descriptor": "Nội dung vừa sức trong 45 phút, không có khái niệm ngoài phạm vi"
+            },
+            {
+              "label": "Bằng chứng cần ghi",
+              "descriptor": "Phần cần cắt/thêm và lý do"
+            }
+          ]
+        },
+        {
+          "criterion_id": "chat-luong-cau-hoi",
+          "description": "Chất lượng câu hỏi",
+          "levels": [
+            {
+              "label": "Đạt khi",
+              "descriptor": "Câu hỏi đo đúng nội dung đã dạy, đáp án xác định được"
+            },
+            {
+              "label": "Bằng chứng cần ghi",
+              "descriptor": "Câu cần sửa và cách sửa"
+            }
+          ]
+        },
+        {
+          "criterion_id": "phan-hoa-tiep-can",
+          "description": "Phân hóa/tiếp cận",
+          "levels": [
+            {
+              "label": "Đạt khi",
+              "descriptor": "Có lựa chọn hỗ trợ và không chỉ dựa vào màu/thao tác"
+            },
+            {
+              "label": "Bằng chứng cần ghi",
+              "descriptor": "Hoạt động hoặc học liệu liên quan"
+            }
+          ]
+        },
+        {
+          "criterion_id": "kha-nang-dung-that",
+          "description": "Khả năng dùng thật",
+          "levels": [
+            {
+              "label": "Đạt khi",
+              "descriptor": "Giáo viên có thể chuẩn bị và dạy với thiết bị nêu trong bài"
+            },
+            {
+              "label": "Bằng chứng cần ghi",
+              "descriptor": "Thời gian chuẩn bị và trở ngại"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

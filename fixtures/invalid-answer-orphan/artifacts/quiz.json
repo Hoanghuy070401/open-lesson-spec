@@ -1,0 +1,21 @@
+{
+  "schema_version": "0.1.0",
+  "questions": [
+    {
+      "question_id": "q1",
+      "prompt": "Cơ năng của một vật được tính bằng tổng của những đại lượng nào?",
+      "type": "multiple_choice",
+      "options": [
+        "Động năng và thế năng",
+        "Động năng và công suất",
+        "Thế năng và nhiệt lượng",
+        "Công và công suất"
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "status": "released",
+      "rejection_reason": null
+    }
+  ]
+}

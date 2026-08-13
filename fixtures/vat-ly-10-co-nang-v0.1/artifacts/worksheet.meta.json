@@ -1,0 +1,12 @@
+{
+  "schema_version": "0.1.0",
+  "artifact_id": "worksheet",
+  "title": "Phiếu luyện tập — Bài toán vận dụng bảo toàn cơ năng",
+  "claim_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C5"
+  ],
+  "approved": false
+}

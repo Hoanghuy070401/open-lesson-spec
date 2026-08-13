@@ -1,0 +1,3 @@
+check_id=link.orphan_answer_question_id
+validator=eduevals
+note=answer-key.json trả lời q99 không có trong quiz.json; kiểm tra cross-artifact link thuộc EduEvals, validate_package cấp schema không bắt lỗi này

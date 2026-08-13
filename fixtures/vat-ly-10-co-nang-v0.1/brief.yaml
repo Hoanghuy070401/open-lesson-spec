@@ -1,0 +1,14 @@
+schema_version: 0.1.0
+topic: Cơ năng và sự chuyển hóa giữa động năng, thế năng
+audience: học sinh lớp 10
+objectives:
+- Giải thích được cơ năng trong tình huống trọng lực là tổng động năng và thế năng
+  trọng trường; xác định đại lượng nào tăng/giảm khi độ cao và tốc độ thay đổi
+- Phân biệt được bảo toàn cơ năng với bảo toàn tổng năng lượng trong tình huống có
+  và không có ma sát
+- Vận dụng bảo toàn cơ năng để tính một đại lượng chưa biết trong tình huống đơn giản,
+  bỏ qua ma sát và lực cản
+language: vi
+pedagogy_pack: pedagogy-skill@0.1.0
+constraints:
+- 1 tiết 45 phút

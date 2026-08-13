@@ -1,0 +1,22 @@
+{
+  "schema_version": "0.1.0",
+  "package_schema_version": "0.1.0",
+  "built_at": "2026-08-11T09:06:58.555579+00:00",
+  "builder": {
+    "lessonforge_version": null,
+    "eduevals_version": null,
+    "pedagogy_pack_version": null
+  },
+  "artifact_hashes": {
+    "artifacts/answer-key.json": "sha256:a14a510e6f0a902dae0c1a0a0b39c5f360ffe1b7fb516d1b16b9c791d3f8aea0",
+    "artifacts/quiz.json": "sha256:9977ffefd37d96a295d8c1bb474085267f950ee7f8a7cd30f76a9b2f89e40407",
+    "artifacts/rubric.json": "sha256:941b7094a47b4107445ea1fd4a445b9ebf798eaf723600e2ca53b2dd8da72cb7",
+    "artifacts/student-handout.md": "sha256:9103e515fe6508ba723c78562b48a554f3f58bf885fc2473141adbef59dd5c9a",
+    "artifacts/student-handout.meta.json": "sha256:38800d69c881c3498256a4f911580fd4340f9914764b95621ae182c7d23a4cc0",
+    "artifacts/teacher-guide.md": "sha256:9bd8868cca2f35a050d269887fe1dd22f6bcc6aec1d520256d699ada83ea2596",
+    "artifacts/teacher-guide.meta.json": "sha256:c7f0f17ca51a84f5b176b9b50c7e4e0c33edbb766447d3b568c10ec1e1a312e8",
+    "artifacts/worksheet.md": "sha256:c51a584d8f108633822cbd605dce6b85d4b06ff60352f6342b997f8a8cdfa285",
+    "artifacts/worksheet.meta.json": "sha256:725ec6e360e9932113231c521162c11b3e330e4f584165b8e68d38ead4460e00"
+  },
+  "eval_summary_ref": null
+}

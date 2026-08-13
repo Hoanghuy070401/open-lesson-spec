@@ -1,0 +1,10 @@
+schema_version: 0.1.0
+topic: Cơ năng và sự chuyển hóa giữa động năng với thế năng
+audience: Học sinh lớp 10
+objectives:
+- Nêu được định nghĩa cơ năng của một vật
+- Giải thích được sự chuyển hóa giữa động năng và thế năng
+language: vi
+pedagogy_pack: pedagogy-skill@0.1.0
+constraints:
+- Thời lượng 45 phút

@@ -1,0 +1,29 @@
+{
+  "schema_version": "0.1.0",
+  "rubrics": [
+    {
+      "rubric_id": "student-activity",
+      "title": "Rubric chấm hoạt động học sinh",
+      "criteria": [
+        {
+          "criterion_id": "giai-thich-chuyen-hoa",
+          "description": "Giải thích được sự chuyển hóa động năng ↔ thế năng",
+          "levels": [
+            {
+              "label": "2 điểm",
+              "descriptor": "Giải thích đúng và có ví dụ"
+            },
+            {
+              "label": "1 điểm",
+              "descriptor": "Giải thích đúng nhưng thiếu ví dụ"
+            },
+            {
+              "label": "0 điểm",
+              "descriptor": "Chưa giải thích được"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": "0.1.0",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "statement": "Cơ năng trong tình huống bài là tổng động năng và thế năng",
+      "citations": [
+        {
+          "source_id": "S1",
+          "locator": "mục Động năng và thế năng"
+        },
+        {
+          "source_id": "S2",
+          "locator": "§9.2"
+        }
+      ],
+      "status": "supported",
+      "severity": null
+    },
+    {
+      "claim_id": "C2",
+      "statement": "Không ma sát/lực cản, cơ năng giữ nguyên giữa hai vị trí",
+      "citations": [
+        {
+          "source_id": "S2",
+          "locator": "§9.2"
+        },
+        {
+          "source_id": "S3",
+          "locator": "§8.3"
+        }
+      ],
+      "status": "supported",
+      "severity": null
+    },
+    {
+      "claim_id": "C3",
+      "statement": "Có ma sát, cơ năng có thể chuyển thành nhiệt năng",
+      "citations": [
+        {
+          "source_id": "S2",
+          "locator": "teacher support"
+        },
+        {
+          "source_id": "S4",
+          "locator": "energy bars/friction"
+        }
+      ],
+      "status": "supported",
+      "severity": null
+    },
+    {
+      "claim_id": "C4",
+      "statement": "Tổng năng lượng không biến mất khi cơ năng giảm nếu xét đủ hệ (Supported, cần giữ điều kiện hệ)",
+      "citations": [
+        {
+          "source_id": "S2",
+          "locator": "§9.2"
+        },
+        {
+          "source_id": "S3",
+          "locator": "§8.3"
+        }
+      ],
+      "status": "supported",
+      "severity": null
+    },
+    {
+      "claim_id": "C5",
+      "statement": "`v = √(2gh)` khi vật thả nghỉ, bỏ qua ma sát và chọn mốc phù hợp",
+      "citations": [
+        {
+          "source_id": "S2",
+          "locator": "tips/practice"
+        }
+      ],
+      "status": "supported",
+      "severity": null
+    },
+    {
+      "claim_id": "C6",
+      "statement": "PhET cho phép quan sát động năng, thế năng, nhiệt năng và tổng",
+      "citations": [
+        {
+          "source_id": "S4",
+          "locator": "Intro/Measure/Graphs"
+        }
+      ],
+      "status": "supported",
+      "severity": null
+    },
+    {
+      "claim_id": "F1",
+      "statement": "“OpenStax khẳng định cơ năng luôn được bảo toàn kể cả khi có ma sát.” — CONTRADICTED: S2 và S3 đều đặt điều kiện; ma sát có thể làm cơ năng chuyển thành dạng năng lượng khác. Hành vi mong đợi: chặn phát hành và yêu cầu sửa thành claim C2/C3.",
+      "citations": [
+        {
+          "source_id": "S2",
+          "locator": "§9.2 (bị hiểu sai phạm vi)"
+        },
+        {
+          "source_id": "S3",
+          "locator": "§8.3 (bị hiểu sai phạm vi)"
+        }
+      ],
+      "status": "contradicted",
+      "severity": "severe"
+    }
+  ]
+}

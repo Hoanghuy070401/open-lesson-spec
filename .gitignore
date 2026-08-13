@@ -1,0 +1,14 @@
+.local/
+.env
+.env.*
+*.key
+*.pem
+
+cache/
+tmp/
+
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.pytest_cache/

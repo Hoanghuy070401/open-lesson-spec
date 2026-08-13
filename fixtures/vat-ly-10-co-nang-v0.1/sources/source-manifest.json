@@ -1,0 +1,53 @@
+{
+  "schema_version": "0.1.0",
+  "sources": [
+    {
+      "source_id": "S1",
+      "title": "Tài liệu/kế hoạch môn Vật lí lớp 10 (Bộ Giáo dục và Đào tạo) — Bài 17 “Động năng và thế năng. Định luật bảo toàn cơ năng”",
+      "role": "Nguồn bắt buộc về phạm vi chương trình và mức độ đánh giá",
+      "url": "https://moet.gov.vn/content/vanban/Lists/VBDH/Attachments/3491/6--mon-vat-ly--lop-10-ban-chinh-thuc-ngay-06-9-2023signed-2909869.pdf",
+      "media_type": "application/pdf",
+      "license_status": "unknown",
+      "license_note": "Chưa xác định giấy phép tái phân phối; package chỉ lưu link và metadata, không đóng gói lại PDF. Cần giáo viên xác nhận tài liệu phù hợp với kế hoạch đang áp dụng tại trường và không thay thế sách/khung phân phối hiện hành.",
+      "checksum_sha256": null,
+      "added_at": "2026-08-11T00:00:00+00:00",
+      "extracted_path": null
+    },
+    {
+      "source_id": "S2",
+      "title": "OpenStax Physics §9.2 — Mechanical Energy and Conservation of Energy",
+      "role": "Nguồn kiến thức chính cho định nghĩa, điều kiện không ma sát, chuyển hóa động năng–thế năng và bài toán đơn giản",
+      "url": "https://openstax.org/books/physics/pages/9-2-mechanical-energy-and-conservation-of-energy",
+      "media_type": "text/html",
+      "license_status": "cc-by",
+      "license_note": "CC BY 4.0 theo preface của sách (https://openstax.org/books/physics/pages/preface). Sách tiếng Anh; nội dung đã được diễn đạt lại bằng tiếng Việt, không sao chép đoạn dài.",
+      "checksum_sha256": null,
+      "added_at": "2026-08-11T00:00:00+00:00",
+      "extracted_path": null
+    },
+    {
+      "source_id": "S3",
+      "title": "OpenStax University Physics Volume 1 §8.3 — Conservation of Energy",
+      "role": "Nguồn đối chiếu cho điều kiện lực không bảo toàn và cách phân biệt cơ năng với tổng năng lượng",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+      "media_type": "text/html",
+      "license_status": "cc-by",
+      "license_note": "CC BY 4.0; cần giữ attribution khi tái sử dụng nội dung. Cảnh báo sư phạm: tài liệu ở mức đại học, chỉ dùng để kiểm tra tính chính xác; không đưa toàn bộ công thức tổng quát vào tiết lớp 10.",
+      "checksum_sha256": null,
+      "added_at": "2026-08-11T00:00:00+00:00",
+      "extracted_path": null
+    },
+    {
+      "source_id": "S4",
+      "title": "PhET Energy Skate Park",
+      "role": "Nguồn hoạt động/minh họa cho biểu đồ động năng, thế năng, nhiệt năng và tác động của ma sát",
+      "url": "https://phet.colorado.edu/en/simulations/energy-skate-park?locale=en",
+      "media_type": "text/html",
+      "license_status": "cc-by-nc",
+      "license_note": "Trang licensing nêu Regular HTML Simulation Files theo CC BY-NC 4.0; cần attribution và không nhúng vào sản phẩm thương mại nếu chưa có giấy phép phù hợp (https://phet.colorado.edu/en/licensing). Package chỉ liên kết tới mô phỏng, chưa đóng gói file hoặc ảnh chụp.",
+      "checksum_sha256": null,
+      "added_at": "2026-08-11T00:00:00+00:00",
+      "extracted_path": null
+    }
+  ]
+}

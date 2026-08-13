@@ -1,0 +1,13 @@
+schema_version: 0.1.0
+project_id: co-nang-va-su-chuyen-hoa-nang-luong
+title: Cơ năng và sự chuyển hóa năng lượng
+language: vi
+subject: vat-ly
+grade_level: lop-10
+status: draft
+created_at: '2026-08-11T00:00:00+00:00'
+updated_at: '2026-08-11T00:00:00+00:00'
+labels:
+  teacher_reviewed: unverified
+  peer_reviewed: unverified
+  classroom_tested: unverified

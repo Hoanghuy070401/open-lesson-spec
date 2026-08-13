@@ -1,0 +1,17 @@
+{
+  "schema_version": "0.1.0",
+  "sources": [
+    {
+      "source_id": "S1",
+      "title": "Sách giáo khoa Vật lí 10 — Chương Năng lượng",
+      "role": "nguồn bắt buộc về phạm vi chương trình",
+      "url": null,
+      "media_type": "application/pdf",
+      "license_status": "internal",
+      "license_note": "Dùng nội bộ cho mục đích soạn giảng",
+      "checksum_sha256": null,
+      "added_at": "2026-08-11T09:00:00+00:00",
+      "extracted_path": null
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "answers": [
+    {
+      "question_id": "q1",
+      "answer": "B. Động năng.",
+      "explanation": "Thế năng giảm và chuyển thành động năng; tổng cơ năng giữ nguyên trong mô hình bỏ qua ma sát."
+    },
+    {
+      "question_id": "q2",
+      "answer": "B. Chuyển chủ yếu thành nhiệt năng.",
+      "explanation": "Ma sát làm một phần cơ năng chuyển thành nhiệt năng."
+    },
+    {
+      "question_id": "q3",
+      "answer": "B. 10 m/s.",
+      "explanation": "`mgh = 1/2 mv²`, suy ra `v = √(2gh) = 10 m/s`."
+    },
+    {
+      "question_id": "q4",
+      "answer": "Muốn lên cao hơn, thế năng cuối phải lớn hơn thế năng đầu. Khi không có nguồn năng lượng bổ sung và cơ năng bảo toàn, điều đó không thể xảy ra.",
+      "explanation": null
+    },
+    {
+      "question_id": "q5",
+      "answer": "B. Vật rơi, bỏ qua lực cản không khí.",
+      "explanation": "Trọng lực là lực thế; khi bỏ qua lực cản, cơ năng bảo toàn."
+    },
+    {
+      "question_id": "q6",
+      "answer": "D. 60 J.",
+      "explanation": "`Wt = mgh = 2 × 10 × 3 = 60 J`; ở mốc thế năng, năng lượng này chuyển thành động năng."
+    },
+    {
+      "question_id": "q7",
+      "answer": "C. Có ma sát, cơ năng có thể chuyển thành nhiệt năng trong khi tổng năng lượng vẫn được bảo toàn nếu xét đủ hệ.",
+      "explanation": "Phải phân biệt cơ năng với tổng năng lượng."
+    }
+  ]
+}

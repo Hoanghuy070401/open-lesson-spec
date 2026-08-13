@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.1.0",
+  "artifact_id": "teacher-guide",
+  "title": "Kế hoạch bài dạy — Cơ năng và sự chuyển hóa năng lượng",
+  "claim_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6"
+  ],
+  "approved": false
+}

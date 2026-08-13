@@ -1,0 +1,3 @@
+check_id=schema.missing_file
+validator=open-lesson-spec
+note=claims.json bị xóa khỏi package

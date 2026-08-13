@@ -1,0 +1,29 @@
+{
+  "schema_version": "0.1.0",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "statement": "Cơ năng của một vật bằng tổng động năng và thế năng của vật đó.",
+      "citations": [
+        {
+          "source_id": "S1",
+          "locator": "§9.2"
+        }
+      ],
+      "status": "supported",
+      "severity": null
+    },
+    {
+      "claim_id": "C1",
+      "statement": "Cơ năng được bảo toàn khi vật chỉ chịu tác dụng của trọng lực.",
+      "citations": [
+        {
+          "source_id": "S1",
+          "locator": "§9.2"
+        }
+      ],
+      "status": "supported",
+      "severity": null
+    }
+  ]
+}

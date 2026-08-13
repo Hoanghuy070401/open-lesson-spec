@@ -1,0 +1,127 @@
+{
+  "schema_version": "0.1.0",
+  "questions": [
+    {
+      "question_id": "q1",
+      "prompt": "Một vật trượt không ma sát từ đỉnh xuống đáy. Đại lượng nào tăng khi vật đi xuống?",
+      "type": "multiple_choice",
+      "options": [
+        "Thế năng.",
+        "Động năng.",
+        "Cơ năng.",
+        "Khối lượng."
+      ],
+      "claim_ids": [
+        "C1",
+        "C2"
+      ],
+      "status": "released",
+      "rejection_reason": null
+    },
+    {
+      "question_id": "q2",
+      "prompt": "Khi bật ma sát trong mô phỏng, cơ năng của người trượt giảm. Điều gì xảy ra với phần năng lượng tương ứng?",
+      "type": "multiple_choice",
+      "options": [
+        "Biến mất hoàn toàn.",
+        "Chuyển chủ yếu thành nhiệt năng.",
+        "Làm khối lượng giảm.",
+        "Chuyển hết thành thế năng."
+      ],
+      "claim_ids": [
+        "C3",
+        "C4"
+      ],
+      "status": "released",
+      "rejection_reason": null
+    },
+    {
+      "question_id": "q3",
+      "prompt": "Một vật bắt đầu từ trạng thái nghỉ ở độ cao `h = 5 m`, bỏ qua ma sát và lấy `g = 10 m/s²`. Tốc độ ở mốc thế năng bằng bao nhiêu?",
+      "type": "calculation",
+      "options": [
+        "5 m/s.",
+        "10 m/s.",
+        "25 m/s.",
+        "50 m/s."
+      ],
+      "claim_ids": [
+        "C2",
+        "C5"
+      ],
+      "status": "released",
+      "rejection_reason": null
+    },
+    {
+      "question_id": "q4",
+      "prompt": "Tại sao người trượt không ma sát không thể tự lên cao hơn điểm xuất phát nếu ban đầu được thả từ trạng thái nghỉ?",
+      "type": "short_answer",
+      "options": null,
+      "claim_ids": [
+        "C1",
+        "C2"
+      ],
+      "status": "released",
+      "rejection_reason": null
+    },
+    {
+      "question_id": "q5",
+      "prompt": "Trong trường hợp nào có thể dùng trực tiếp `Wđ1 + Wt1 = Wđ2 + Wt2`?",
+      "type": "multiple_choice",
+      "options": [
+        "Vật trượt trên mặt phẳng có ma sát lớn.",
+        "Vật rơi, bỏ qua lực cản không khí.",
+        "Xe đang được động cơ tăng tốc.",
+        "Người đang đẩy một thùng hàng."
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "status": "released",
+      "rejection_reason": null
+    },
+    {
+      "question_id": "q6",
+      "prompt": "Một vật `2 kg` ở độ cao `3 m`, đứng yên, lấy `g = 10 m/s²`. Bỏ qua ma sát. Động năng tại mốc thế năng bằng bao nhiêu?",
+      "type": "calculation",
+      "options": [
+        "6 J.",
+        "15 J.",
+        "30 J.",
+        "60 J."
+      ],
+      "claim_ids": [
+        "C1",
+        "C2"
+      ],
+      "status": "released",
+      "rejection_reason": null
+    },
+    {
+      "question_id": "q7",
+      "prompt": "Chọn phát biểu đúng nhất:",
+      "type": "multiple_choice",
+      "options": [
+        "Khi cơ năng giảm thì tổng năng lượng luôn giảm.",
+        "Có ma sát thì không thể dùng định luật bảo toàn năng lượng.",
+        "Có ma sát, cơ năng có thể chuyển thành nhiệt năng trong khi tổng năng lượng vẫn được bảo toàn nếu xét đủ hệ.",
+        "Nhiệt năng chỉ xuất hiện khi vật dừng hẳn."
+      ],
+      "claim_ids": [
+        "C3",
+        "C4"
+      ],
+      "status": "released",
+      "rejection_reason": null
+    },
+    {
+      "question_id": "q8",
+      "prompt": "Một lò xo có độ cứng `k` bị nén đoạn `x`. Hãy chứng minh công thức thế năng đàn hồi `Wt = 1/2 kx²`.",
+      "type": "short_answer",
+      "options": null,
+      "claim_ids": [],
+      "status": "rejected",
+      "rejection_reason": "Ngoài nội dung đã dạy: tiết học không dạy lực đàn hồi, định luật Hooke hoặc cách suy ra công thức thế năng đàn hồi"
+    }
+  ]
+}
